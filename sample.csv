@@ -1,0 +1,11 @@
+student_id,name,email,subject_code,marks,semester,academic_year
+STU202300013,Alice Johnson,alice.johnson@university.edu,MATH101,88.5,Fall,2023
+STU202300013,Alice Johnson,alice.johnson@university.edu,PHY101,92.0,Fall,2023
+STU202300013,Alice Johnson,alice.johnson@university.edu,CHEM101,85.5,Fall,2023
+STU202300013,Alice Johnson,alice.johnson@university.edu,ENG101,90.0,Fall,2023
+STU202300013,Alice Johnson,alice.johnson@university.edu,CS101,95.5,Fall,2023
+STU202300014,Bob Wilson,bob.wilson@university.edu,MATH101,76.5,Fall,2023
+STU202300014,Bob Wilson,bob.wilson@university.edu,PHY101,82.0,Fall,2023
+STU202300014,Bob Wilson,bob.wilson@university.edu,CHEM101,79.5,Fall,2023
+STU202300014,Bob Wilson,bob.wilson@university.edu,ENG101,84.0,Fall,2023
+STU202300014,Bob Wilson,bob.wilson@university.edu,CS101,88.5,Fall,2023
